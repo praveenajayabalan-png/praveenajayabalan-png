@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210">
+ <defs><pattern id="g" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#ef3340" stroke-opacity=".08"/></pattern></defs>
+ <rect width="1200" height="210" rx="18" fill="#190f12" stroke="#3b2028"/><rect width="1200" height="210" rx="18" fill="url(#g)"/>
+ <rect x="28" y="28" width="9" height="9" rx="1" fill="#ef3340"/>
+ <text x="52" y="38" fill="#ef3340" font-family="monospace" font-size="15" font-weight="bold">projects</text>
+ <text x="245" y="38" fill="#b99da3" font-family="monospace" font-size="12">git status --short</text>
+ 
+ <g font-family="monospace">
+ <rect x="35" y="65" width="550" height="115" rx="12" fill="#241419" stroke="#3b2028"/><text x="58" y="98" fill="#ef3340" font-size="18">01 / AI-BASED SMART BLIND STICK</text><text x="58" y="128" fill="#f5e9eb" font-size="14">Assistive technology • embedded systems • AI-oriented features</text><text x="58" y="157" fill="#b99da3" font-size="12">ESP32 / sensors / GPS / dashboard</text>
+ <rect x="615" y="65" width="550" height="115" rx="12" fill="#241419" stroke="#3b2028"/><text x="638" y="98" fill="#ef3340" font-size="18">02 / BREW AND BEAN</text><text x="638" y="128" fill="#f5e9eb" font-size="14">E-commerce website project</text><text x="638" y="157" fill="#b99da3" font-size="12">Web development project</text>
+ </g>
+ </svg>
